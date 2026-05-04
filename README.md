@@ -1,1 +1,1 @@
-# 370-scoreboard-Management-System--Group6
+# 370-scoreboard-Management-System
